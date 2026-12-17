@@ -25,18 +25,19 @@ hash table, tree, graph.
 | `M_Hamza_Khan/` | Parts committed by M. Hamza Khan |
 
 ## Code parts in order
-| Part | Folder | What it does |
-|------|--------|--------------|
-| 01 | `Ayaan_Qasim` | Includes, limits, user roles, the Book and Member records, and helper functions for input and text. |
-| 02 | `Asad_Saeed` | Hash table for finding records by ID, doubly linked list for history, and linked-list queue for waitlists. |
-| 03 | `M_Hamza_Khan` | Array stack for undo, linked stack for recent views, circular array queue, graph edges and the category tree node. |
-| 04 | `Michaeel_Farooq` | Adding, checking and printing categories, plus Bubble, Insertion and Merge Sort. |
-| 05 | `Ayaan_Qasim` | Recursive binary search for a book ID. |
-| 06 | `M_Hamza_Khan` | Start of the Library class: registration, login, adding, sorting and searching books, recent views and issuing. |
-| 07 | `Ayaan_Qasim` | Borrow, return, reserve, undo, history, categories, related books and saving to files. |
-| 08 | `M_Hamza_Khan` | Loading saved files and creating the sample data. |
-| 09 | `Asad_Saeed` | Access checks, menus, screen handling and the browsing options. |
-| 10 | `Michaeel_Farooq` | Member and librarian actions, menu choice handling and the login screen. |
+
+| Part | What it does |
+|------|--------------|
+| 01 | Includes, limits, user roles, the Book and Member records, and helper functions for input and text. |
+| 02 | Hash table for finding records by ID, doubly linked list for history, and linked-list queue for waitlists. |
+| 03 | Array stack for undo, linked stack for recent views, circular array queue, graph edges and the category tree node. |
+| 04 | Adding, checking and printing categories, plus Bubble, Insertion and Merge Sort. |
+| 05 | Recursive binary search for a book ID. |
+| 06 | Start of the Library class: registration, login, adding, sorting and searching books, recent views and issuing. |
+| 07 | Borrow, return, reserve, undo, history, categories, related books and saving to files. |
+| 08 | Loading saved files and creating the sample data. |
+| 09 | Access checks, menus, screen handling and the browsing options. |
+| 10 | Member and librarian actions, menu choice handling and the login screen. |
 
 ## How to run
     g++ -std=c++17 main.cpp -o library
