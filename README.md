@@ -19,10 +19,10 @@ hash table, tree, graph.
 | Path | Contents |
 |------|----------|
 | `main.cpp` | The complete program. Compile this file. |
-| `Asad_Saeed/` | Parts committed by Asad Saeed |
-| `Ayaan_Qasim/` | Parts committed by Ayaan Qasim |
-| `Michaeel_Farooq/` | Parts committed by Michaeel Farooq |
-| `M_Hamza_Khan/` | Parts committed by M. Hamza Khan |
+| `Asad_Saeed` | Parts committed by Asad Saeed |
+| `Ayaan_Qasim` | Parts committed by Ayaan Qasim |
+| `Michaeel_Farooq` | Parts committed by Michaeel Farooq |
+| `M_Hamza_Khan` | Parts committed by M. Hamza Khan |
 
 ## Code parts in order
 
